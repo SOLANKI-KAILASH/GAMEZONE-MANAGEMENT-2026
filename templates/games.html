@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}🎮Games | GameZone{% endblock title %}
+
+{% block body %}
+<div class="games">
+  <div class="row">
+    {% for game in gamesDetails %}
+      <div class="col-md-3 mb-4">
+        <div class="card">
+          <img src="{{ game.image.url }}" class="card-img-top" id="games-img" alt="">
+          <div class="card-body">
+            <h4 class="display-7">{{ game.name }}</h4>
+            <p class="card-text">{{ game.description }}</p>
+            <a href="#" class="btn btn-outline-primary" style="margin-bottom:10px;">Price ❀ ₹{{ game.price }}</a>
+            <a href="#" class="btn btn-outline-primary">Time Slots ❀ {{ game.times }}</a>
+            <br><br>
+              <a href="/booking" class="btn btn-primary btn-lg btn-block">Book Now</a>
+          </div>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+{% endblock body %}

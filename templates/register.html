@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}👤 Register | GameZone{% endblock title %}
+{% block body %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8 col-sm-10">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-body p-5">
+                    <h2 class="text-center mb-4 text-primary font-weight-bold">Create Your Account</h2>
+                    <form method="post" id="register-form"action="/register">
+                        {% csrf_token %}
+                        
+                        <!-- User Name input -->
+                        <div class="mb-4">
+                            <label for="username" class="form-label text-muted">User Name</label>
+                            <input type="text" name="username" class="form-control form-control-lg shadow-sm" placeholder="Enter your User Name" required>
+                        </div>
+                    
+                        <!-- Password input -->
+                        <div class="mb-4">
+                            <label for="password" class="form-label text-muted">Password</label>
+                            <input type="password" name="password" class="form-control form-control-lg shadow-sm" placeholder="Enter Your Password" required>
+                        </div>
+                    
+                        <!-- Email input -->
+                        <div class="mb-4">
+                            <label for="email" class="form-label text-muted">Email Address</label>
+                            <input type="email" name="email" class="form-control form-control-lg shadow-sm" placeholder="Enter Your Email Address" required>
+                        </div>
+                    
+                        <!-- Mobile Number input -->
+                        <div class="mb-4">
+                            <label for="mobile" class="form-label text-muted">Mobile No.</label>
+                            <input type="number" name="mobile" class="form-control form-control-lg shadow-sm" placeholder="Enter Your Mobile Number" required>
+                        </div>
+                    
+                        <!-- Address input -->
+                        <div class="mb-4">
+                            <label for="address" class="form-label text-muted">Address</label>
+                            <textarea id="address" name="address" class="form-control form-control-lg shadow-sm" rows="4" placeholder="Enter Your Address" required></textarea>
+                        </div>
+                    
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill shadow-sm">Sign Up</button>
+                        </div>
+                    </form>
+                    {% if message %}
+                    <script>
+                        alert("{{ message }}");
+                    </script>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+{% endblock body %}
+</body>
+</html>

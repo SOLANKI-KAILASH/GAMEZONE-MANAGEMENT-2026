@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+    <title>{% block title %}{% endblock title %}</title>
+    <link rel="stylesheet" href="{% static "style.css" %}">
+    <link rel="shortcut icon" href="{% static "logo.png" %}" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/modern-age" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/games" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Spice&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
+</head>
+<body>
+    <div class="intro">
+        <img src="{% static "logo.png" %}" alt="">
+        <h1 id="title">Game <span id="title2">Zone </span></h1>
+        <img src="{% static "logo.png" %}" alt="">
+    </div>
+    <div class="navbar">
+      <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+        <div class="container-fluid">
+          <!-- Toggler for mobile -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+    
+          <!-- Website Name (shown after the toggle button in mobile) -->
+          <a class="navbar-brand d-lg-none ms-2" href="/" id="title3">Game <span id="title2">Zone</span></a>
+    
+          <!-- Navbar links -->
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-4 mb-lg-0">
+              <li class="nav-item">
+                <h5><a class="nav-link" aria-current="page" href="/">🏠 Home</a></h5>
+              </li>
+              <li class="nav-item">
+                <h5><a class="nav-link" href="/games">🎮 Games</a></h5>
+              </li>
+              <li class="nav-item">
+                <h5><a class="nav-link" href="/services">💁 Services</a></h5>
+              </li>
+              <li class="nav-item">
+                <h5><a class="nav-link" href="/gallery">📸 Gallery</a></h5>
+              </li>
+              <li class="nav-item">
+                <h5><a class="nav-link" href="/about">🤔 About Us</a></h5>
+              </li>
+              <li class="nav-item">
+                <h5><a class="nav-link" href="/cancel">❌ Cancel Ticket</a></h5>
+              </li>
+            </ul>
+    
+            {% if request.session.username %}
+            <h5 class="px-2 text-success">👋 Hi, {{ request.session.username }}</h5>
+            <a href="/logout">
+              <h5 class="px-2">
+                <button class="btn btn-outline-danger" type="button">🚪 Logout</button>
+              </h5>
+            </a>
+            {% else %}
+            <a href="/register">
+              <h5 class="px-2">
+                <button class="btn btn-outline-success" type="button">👤 Register</button>
+              </h5>
+            </a>
+            <a href="/login">
+              <h5 class="px-2">
+                <button class="btn btn-outline-success" type="button">👤 Log In</button>
+              </h5>
+            </a>
+            {% endif %}
+          </div>
+        </div>
+      </nav>
+    </div>
+    
+    {% block body %}{% endblock body %}
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+</body>
+</html>

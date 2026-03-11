@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block title %}❌Cancel Ticket | GameZone{% endblock title %}
+{% block body %}
+
+<div class="cancel-form">
+    <form method="post" action="/cancel">
+        {% csrf_token %}
+    
+        <div class="row mb-3">
+            <label for="fullname" class="col-sm-2 col-form-label col-form-label-lg">Full Name:</label>
+            <div class="col-sm-6">
+                <input type="text" name="fullname" class="form-control form-control-lg input" placeholder="Enter Your Full Name" required>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="email" class="col-sm-2 col-form-label col-form-label-lg">Email:</label>
+            <div class="col-sm-6">
+                <input type="email" name="email" class="form-control form-control-lg input" placeholder="Enter Your Email" required>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="phone" class="col-sm-2 col-form-label col-form-label-lg">Phone Number:</label>
+            <div class="col-sm-6">
+                <input type="tel" name="phone" class="form-control form-control-lg input" placeholder="Enter Your Phone Number" required>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="game_type" class="col-sm-2 col-form-label col-form-label-lg">Game Type:</label>
+            <div class="col-sm-6">
+                <select name="games" class="form-select form-select-lg input" required>
+                    <option value="">-- Select a Game --</option>
+                    {% for game in gamesDetails %}
+                        <option value="{{ game.name}}">{{ game.name }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="booked_date" class="col-sm-2 col-form-label col-form-label-lg">Booked Date:</label>
+            <div class="col-sm-6">
+                <input type="date" name="booked_date" class="form-control form-control-lg input" required>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="time_slot" class="col-sm-2 col-form-label col-form-label-lg">Time Slot:</label>
+            <div class="col-sm-6">
+                <select name="time_slot" class="form-select form-select-lg input" required>
+                    <option value="">-- Select a Time Slot --</option>
+                    <option value="10:00 AM - 11:00 AM">10:00 AM - 11:00 AM</option>
+                    <option value="11:00 AM - 12:00 PM">11:00 AM - 12:00 PM</option>
+                    <option value="12:00 PM - 01:00 PM">12:00 PM - 01:00 PM</option>
+                    <option value="01:00 PM - 02:00 PM">01:00 PM - 02:00 PM</option>
+                    <option value="02:00 PM - 03:00 PM">02:00 PM - 03:00 PM</option>
+                    <option value="03:00 PM - 04:00 PM">03:00 PM - 04:00 PM</option>
+                    <option value="04:00 PM - 05:00 PM">04:00 PM - 05:00 PM</option>
+                    <option value="05:00 PM - 06:00 PM">05:00 PM - 06:00 PM</option>
+                    <option value="06:00 PM - 07:00 PM">06:00 PM - 07:00 PM</option>
+                    <option value="07:00 PM - 08:00 PM">07:00 PM - 08:00 PM</option>
+                </select>
+            </div>
+        </div>
+    
+        <div class="row mb-3">
+            <label for="reason" class="col-sm-2 col-form-label col-form-label-lg">Reason for Canceling:</label>
+            <div class="col-sm-6">
+                <textarea name="reason" class="form-control form-control-lg input" rows="3" placeholder="Enter the reason for canceling" required></textarea>
+            </div>
+        </div>
+    
+        <div class="row">
+            <div class="col-sm-8 text-end">
+                <button type="submit" class="btn btn-danger btn-lg">Cancel Ticket</button>
+            </div>
+        </div>
+    </form>
+</div>
+<br>
+<br>
+<br>
+
+{% endblock body %}

@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}🤔About Us | GameZone{% endblock title %}
+{% block body %}
+{% load static %}
+<div class="about-section">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3672.6313127499916!2d72.66607577337001!3d23.00058125910439!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e87f76a7b32b1%3A0xa486be845169c575!2sPlay%20Zone%20-%20Best%20Game%20Zone%20in%20Ahmedabad%2C%20Play%20Zone%20in%20Vastral%2C%20Indoor%20%26%20Outdoor%20games%2C%20Soft%20Play%2C%20VR%20Games%2C%20Bummper%20Car!5e0!3m2!1sen!2sin!4v1744896670350!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <h1>Ved Arcade Play Zone
+        <div class="about-details">
+            <h5 class="about-para">4th floor, Ved Arcade Mall, Sardar Patel Ring Rd, </h5>
+            <h5 class="about-para">opp. Vastral Lake Road, Pranami Nagar, Vastral,</h5>
+            <h5 class="about-para">Ahmedabad, Gujarat 382418</h5>
+            <h5 id="contact-no" class="about-para">Contact Number: <a href="tel:+919499675701">+91 9499675701</a></h5>
+            <h5 id="" class="about-para"> Email Address: <a href="mailto:solanki.kailash.3112@gmail.com">solanki.kailash.3112@gmail.com </a></h5>
+        </div>
+   
+            <a href="https://www.instagram.com/vedplayzone_official/"><img src="{% static "ig_logo.svg" %}" class="logo" alt=""></a>
+            <a href="https://www.youtube.com/@playzone4"><img src="{% static "yt_logo.svg" %}" class="logo" alt=""></a>
+        </h1>
+</div><br>
+<div class="reviews">
+    <img src="{% static "review1.png" %}" alt="">
+    <img src="{% static "review2.png" %}" alt="">
+    <img src="{% static "review3.png" %}" alt="">
+    <img src="{% static "review4.png" %}" alt="">
+    <img src="{% static "review5.png" %}" alt="">
+    <img src="{% static "review6.png" %}" alt="">
+</div>
+<br>
+<br>
+<br>
+{% endblock body %}

@@ -1,0 +1,484 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-image: url("background1.jpg");
+    /* background-image: url("background.avif"); */
+    background-size: contain;
+    color: aqua;
+}
+
+.intro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+
+#title {
+    font-family: Modern Age;
+    color: rgb(249, 249, 3);
+    font-size: 70px;
+    padding-top: 2rem;
+}
+
+#title2 {
+    color: rgb(6, 248, 248);
+}
+
+#title3 {
+    font-family: Modern Age;
+    color: rgb(249, 249, 3);
+    font-size: 30px;
+}
+
+.intro img {
+    height: 10rem;
+    width: 10rem;
+}
+
+.navbar {
+    margin-left: 10rem;
+    margin-bottom: 1rem;
+}
+
+.navbar h5:active{
+    color: black;
+}
+
+.gallery-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.7rem;
+    margin: 0rem 2rem 0rem 3rem;
+}
+
+.gallery-images img {
+    height: 25rem;
+    width: 21.5rem;
+    border-radius: 1rem;
+    transition: all 0.4s ease-in-out;
+    position: relative;
+}
+
+img:hover {
+    bottom: 5px;
+
+    transform: scale(1.02);
+}
+
+video {
+    height: 30rem;
+    margin-left: 4rem;
+    border-radius: 1rem;
+    transition: all 0.4s ease-in-out;
+    position: relative;
+}
+
+video:hover {
+    bottom: 5px;
+    transform: scale(1.02);
+}
+
+.home-intro {
+    margin: 0rem 3rem 0rem 0rem;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.street-view {
+    margin-left: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+iframe {
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+
+.about-section {
+    display: flex;
+    margin-left: 3rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.about-details {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 1rem;
+    gap: 0.2rem;
+}
+
+.about-details #contact-no {
+    margin-top: 1rem;
+}
+
+.reviews {
+    margin-left: 4rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.reviews img {
+    height: 20rem;
+    width: 42rem;
+    border-radius:10px;
+}
+
+.logo {
+    height: 7rem;
+    width: 5rem;
+}
+
+.games {
+    margin: 0rem 3rem 0rem 3rem;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#games-img {
+    height: 18rem;
+    width: 21rem;
+}
+
+.booking-form {
+    margin-left: 18rem;
+}
+
+.booking-form label{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.cancel-form {
+    margin-left: 20rem;
+}
+.cancel-form label{
+    color: white;
+    font-size: 1.5rem;
+}
+
+.about-section h1 {
+    font-family: Bungee Spice;
+    display: block;
+}
+
+
+.about-section .about-para {
+    font-family: Bungee Spice;
+    font-size: 1.5rem;
+}
+
+.services .section {
+    padding: 0rem 2.5rem 4rem 2.5rem;
+    max-width: 1100px;
+    margin-left:17rem;
+}
+
+.services .section h2 {
+    font-size: 2.5rem;
+    font-family: Bungee Spice;
+    color: #e65100;
+    margin-bottom: 1rem;
+}
+
+.services .features,
+.services .categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.services .card {
+    background: white;
+    padding: 1.5rem;
+    font-size: 1.3rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.services .card:hover {
+    transform: translateY(-5px);
+}
+
+.services footer {
+    background-color: #e65100;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+.services .action-btn {
+    display: inline-block;
+    color: white;
+    font-size: 1.3rem;
+    padding: 0.75rem 1.5rem;
+    margin-top: 1rem;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+
+.services .testimonial {
+    font-size: 1.4rem;
+    color: white;
+    font-style: italic;
+    margin-top: 2rem;
+    padding-left: 1rem;
+    border-left: 4px solid #f57c00;
+}
+
+footer{
+    background-color: transparent;
+}
+
+.footer-title{
+    font-size: 1.5rem;
+}
+
+.footer-data{
+    font-size: 1.1rem;
+}
+
+.a-tags{
+    text-decoration: none;
+    color: white;
+}
+
+@media (max-width: 1080px) {
+    #title {
+        font-size: 5rem;
+    }
+
+    .intro img {
+        height: 12rem;
+        width: 12rem;
+    }
+
+    .services .section h2 {
+        font-size: 2.5rem;
+    }
+
+    .services .card {
+        font-size: 1.5rem;
+    }
+
+    .about-section h1 {
+        font-size: 3rem;
+    }
+
+    .about-section .about-para {
+        font-size: 1.5rem;
+    }
+
+    .reviews {
+        margin-left: 4rem;
+    }
+
+    .reviews img {
+        height: 28rem;
+        width: 45rem;
+    }
+
+    .navbar {
+        margin-left: 2rem;
+        width: 900px;
+    }
+
+    .games {
+        margin: 0 2rem;
+    }
+
+    .games .col-md-3 {
+        flex: 0 0 33.33%;  /* 3 columns */
+        max-width: 33.33%;
+        padding: 1rem;
+    }
+
+    #games-img {
+        height: 22rem;
+        width: 100%;
+    }
+
+    .card {
+        margin-bottom: 2rem;
+    }
+
+    .cancel-form {
+        margin-left: 4rem;
+    }
+
+    .cancel-form .input {
+        width: 38rem;
+    }
+
+    .booking-form {
+        margin-left: 2rem;
+        margin-right: 6rem;
+    }
+
+    .booking-form .input {
+        width: 38rem;
+    }
+
+    .street-view {
+        margin-left: 5rem;
+    }
+
+    .gallery-images img {
+        height: 25rem;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    #title {
+        font-size: 4rem;
+    }
+    .intro img {
+        height: 10rem;
+        width: 10rem;
+    }
+    .services .section h2 {
+        font-size: 2rem;
+    }
+    .services .card{
+        font-size: 1.3rem;
+    }
+    .about-section h1 {
+        font-size: 2.5rem;
+    }
+    .about-section .about-para {
+        font-size: 1.3rem;
+    }
+    .reviews {
+        margin-left: 3rem;
+    }
+    .reviews img {
+        height: 23rem;
+        width: 40rem;
+    }
+    .navbar {
+        margin-left: 1rem;
+        width: 680px;
+    }
+    .games{
+        margin: 0rem 3rem 0rem rem;
+    }
+    .street-view{
+        margin-left: 4rem;
+    }
+    .gallery-images img {
+        height: 22rem;
+        width: 20rem;
+    }
+    .games {
+        margin: 0 1rem;
+    }
+    .games .col-md-3 {
+        flex: 0 0 50%;  /* 2 columns on medium screens */
+        max-width: 50%;
+        padding: 1rem; /* Add some padding between cards */
+    }
+    #games-img {
+        height: 18rem;
+        width: 100%;
+    }
+    .card {
+        margin-bottom: 1.5rem;
+    }
+    .cancel-form {
+        margin-left: 3rem;
+    }
+    .cancel-form .input{
+        width: 33rem;
+    }
+    .booking-form {
+        margin-left: 0rem;
+        margin-right: 8rem;
+    }
+    .booking-form .input{
+        width: 33rem;
+    }
+    
+}
+
+@media (max-width: 480px) {
+    #title {
+        font-size: 2.6rem;
+        position: relative;
+        bottom: 0.7rem;
+    }
+    .intro img {
+        height: 6rem;
+        width: 6rem;
+    }
+    .services .section h2 {
+        font-size: 2rem;
+    }
+    .services .card{
+        font-size: 1.3rem;
+    }
+    .about-section h1 {
+        font-size: 2rem;
+    }
+    .about-section .about-para {
+        font-size: 1.2rem;
+    }
+    .reviews {
+        margin-left: 1rem;
+
+    }
+    .reviews img {
+        height: 18rem;
+        width: 28rem;
+    }
+    .cancel-form {  
+        margin-left: 1rem;
+    }
+    .cancel-form .input{
+        width: 25rem;
+    }
+    .booking-form {
+        margin-left: 1rem;
+    }
+    .booking-form .input{
+        width: 25rem;
+    }
+    .navbar {
+        margin-left: 1rem;
+        width: 380px;
+    }
+    .games{
+        margin: 0rem 3rem 0rem 2rem;
+    }
+    .street-view{
+        margin-left: 1.5rem;
+    }
+    .games .col-md-3 {
+        flex: 0 0 100%;  /* 1 card per row on small screens */
+        max-width: 100%; /* Full width per card */
+        padding: 0.5rem; /* Adjust padding for better layout */
+    }
+
+    #games-img {
+        height: 15rem;  /* Smaller height for small screens */
+        width: 100%;    /* Ensure image fills the card */
+    }
+}
+
